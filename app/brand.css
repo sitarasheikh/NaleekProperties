@@ -1,0 +1,8 @@
+:root{
+ /* Official brand colors */
+ --gold:#977717; --blush:#d69b88; --petal:#ede3df;
+ /* Shades and tints of the brand colors only */
+ --gold-deep:color-mix(in srgb,var(--gold) 80%,black);
+ --ink:color-mix(in srgb,var(--gold) 30%,black);
+ --ivory:color-mix(in srgb,var(--petal) 20%,white);
+}

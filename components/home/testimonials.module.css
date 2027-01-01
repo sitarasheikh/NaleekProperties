@@ -1,0 +1,7 @@
+.head,.sub{text-align:center}.sub{margin-bottom:2.5rem}
+.list{columns:3;column-gap:2rem}
+.card{break-inside:avoid;margin-bottom:2rem;padding:1.75rem;background:#fff;border:1px solid var(--petal);border-top:3px solid var(--blush)}
+.stars{color:var(--gold);letter-spacing:.15em}.stars span{letter-spacing:0;font-size:.85rem}
+.card blockquote{margin-block:1rem;font:500 1.3rem/1.5 var(--serif)}
+.card figcaption{font-size:.85rem;margin-top:1rem}
+@media(max-width:900px){.list{columns:2}}@media(max-width:640px){.list{columns:1}}

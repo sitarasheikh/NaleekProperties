@@ -1,0 +1,12 @@
+.hero{min-height:65svh;display:grid;place-items:center;text-align:center;padding:4rem 1.5rem;background:linear-gradient(color-mix(in srgb,var(--ink) 58%,transparent),color-mix(in srgb,var(--ink) 58%,transparent)),url(/images/hadley.jpeg) center/cover}
+.hero h1,.hero p{color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;align-items:start}
+.card{background:#fff;border:1px solid var(--petal);overflow-wrap:anywhere}
+.face{position:relative;aspect-ratio:1;background:var(--petal);display:grid;place-items:center}.face img{object-fit:cover;object-position:top}.face b{font:500 4rem var(--serif);color:var(--gold)}
+.body{padding:1.5rem;text-align:center}.title{color:var(--gold);text-transform:uppercase;letter-spacing:.08em;font-size:.85rem}
+.body dl{display:grid;grid-template-columns:auto 1fr;gap:.25rem 1rem;text-align:left;font-size:.85rem;margin-block:1rem;border-top:1px solid var(--petal);padding-top:1rem}.body dt{color:var(--gold)}
+.body details{margin-block:1rem;text-align:left}.body summary{cursor:pointer;color:var(--gold)}.body details p{margin-top:.75rem}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.phoneButton{display:block;margin:1.5rem auto 0;min-width:13rem;max-width:100%;padding:.85rem 2rem;border:1px solid var(--gold);border-radius:999px;background:var(--gold);color:#fff;font-weight:600;letter-spacing:.06em;cursor:pointer;user-select:text;transition:background .2s,box-shadow .2s}
+.phoneButton:hover{box-shadow:0 8px 20px color-mix(in srgb,var(--gold) 30%,transparent)}
+.phoneButton[aria-pressed=true]{background:var(--petal);color:var(--ink)}
